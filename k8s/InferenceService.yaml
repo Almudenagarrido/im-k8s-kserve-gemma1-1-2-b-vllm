@@ -3,6 +3,8 @@ kind: InferenceService
 metadata:
   name: huggingface-gemma2
   namespace: kserve-test
+  annotations:
+    serving.knative.dev/progress-deadline: "30m"
 spec:
   predictor:
     model:
